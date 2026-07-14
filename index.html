@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembayaran QRIS</title>
+<style>
+  :root{
+    --red: #E11D2E;
+    --red-dark: #B3121F;
+    --ink: #1A1A1A;
+    --muted: #6B6B6B;
+    --bg: #F7F4EF;
+    --card: #FFFFFF;
+  }
+  *{ box-sizing: border-box; }
+  body{
+    margin:0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding: 24px;
+  }
+  .card{
+    background: var(--card);
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  .header{
+    background: var(--red);
+    color: white;
+    padding: 18px 20px;
+    text-align:center;
+  }
+  .header h1{
+    margin:0;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+  }
+  .header p{
+    margin: 4px 0 0;
+    font-size: 12px;
+    opacity: 0.9;
+  }
+  .qr-wrap{
+    padding: 24px 24px 8px;
+    text-align:center;
+  }
+  .qr-wrap img{
+    width: 100%;
+    max-width: 320px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+  }
+  .notice{
+    margin: 20px;
+    background: #FFF4E5;
+    border: 1.5px solid #F0B429;
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-align:center;
+  }
+  .notice p{
+    margin:0;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--red-dark);
+    letter-spacing: 0.2px;
+  }
+  .footer{
+    text-align:center;
+    padding: 4px 20px 22px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h1>ACCEL PAY</h1>
+      <p>QRIS &middot; Satu QRIS untuk Semua</p>
+    </div>
+    <div class="qr-wrap">
+      <img src="qris.jpg" alt="QRIS Payment Code">
+    </div>
+    <div class="notice">
+      <p>PEMBAYARAN UANG KAS DAN WIFI WAJIB KIRIM BUKTI KE GRUP</p>
+    </div>
+    <div class="footer">
+      Scan menggunakan aplikasi m-banking / e-wallet apa pun
+    </div>
+  </div>
+</body>
+</html>
